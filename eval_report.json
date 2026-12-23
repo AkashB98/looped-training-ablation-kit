@@ -1,0 +1,94 @@
+{
+  "arms": {
+    "base_single_pass": {
+      "flops_proxy_per_example": 9600,
+      "mean_accuracy": 0.0815,
+      "param_count": 4941,
+      "per_seed_accuracy": [
+        0.075,
+        0.0625,
+        0.1125,
+        0.065,
+        0.0925
+      ],
+      "sequential_steps": 1,
+      "std_accuracy": 0.0187
+    },
+    "deeper_single_pass": {
+      "flops_proxy_per_example": 17792,
+      "mean_accuracy": 0.116,
+      "param_count": 9229,
+      "per_seed_accuracy": [
+        0.1075,
+        0.095,
+        0.11,
+        0.13,
+        0.1375
+      ],
+      "sequential_steps": 3,
+      "std_accuracy": 0.0155
+    },
+    "looped_no_extra_training": {
+      "flops_proxy_per_example": 17792,
+      "mean_accuracy": 0.0845,
+      "param_count": 4941,
+      "per_seed_accuracy": [
+        0.0875,
+        0.0775,
+        0.1,
+        0.0875,
+        0.07
+      ],
+      "sequential_steps": 3,
+      "std_accuracy": 0.0102
+    },
+    "looped_post_trained": {
+      "flops_proxy_per_example": 17792,
+      "mean_accuracy": 0.0875,
+      "param_count": 4941,
+      "per_seed_accuracy": [
+        0.0725,
+        0.0775,
+        0.0825,
+        0.0975,
+        0.1075
+      ],
+      "sequential_steps": 3,
+      "std_accuracy": 0.013
+    },
+    "single_pass_post_trained": {
+      "flops_proxy_per_example": 9600,
+      "mean_accuracy": 0.1025,
+      "param_count": 4941,
+      "per_seed_accuracy": [
+        0.07,
+        0.1175,
+        0.1175,
+        0.0975,
+        0.11
+      ],
+      "sequential_steps": 1,
+      "std_accuracy": 0.0178
+    }
+  },
+  "chance_accuracy": 0.0769,
+  "checks": {
+    "all_arms_above_chance": true,
+    "deeper_flops_approx_looped": true,
+    "looped_flops_gt_single_pass": true,
+    "looped_steps_gt_single_pass": true
+  },
+  "mod": 13,
+  "n_seeds": 5,
+  "notes": "Sequential steps and FLOPs proxy are reported separately; looping is not matched compute. Results are reported as measured, including if looping does not help at this scale.",
+  "pretrain_steps": 2,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "target_steps": 4,
+  "task": "multi-step synthetic modular-arithmetic sequence task"
+}
